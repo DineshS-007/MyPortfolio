@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import type { FC } from 'react'
-import { Pill } from './Pill'
 
 interface HeaderProps {
   activeSection: string

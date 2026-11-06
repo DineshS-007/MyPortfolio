@@ -13,17 +13,16 @@ export const HeroSection: FC = () => {
         <span>{meta.location}</span>
         <span>{meta.experienceBadge}</span>
       </div> */}
-
-      <h1 className='lg:text-[48px] text-[24px]'>Hey, I'm Dinesh.</h1>
+      <h1 className='lg:text-[48px] text-[24px]'>Hey, I'm <span className='bg-[#090a05] text-[#d1e030] !pr-[8px] !pl-[8px]'>Dinesh.</span></h1>
 
       <h1 className="hero_word">
         <span className="hero_line hero_line--left">{meta.heroLine1}</span>
         <span className="hero_line hero_line--right">{meta.heroLine2}</span>
       </h1>
 
-      {/* <div className="hero_circle" aria-hidden="true">
-        <span>{meta.circleBadge}</span>
-      </div> */}
+      <div className="hero_circle" aria-hidden="true">
+        <span className='hero_line hero_line--left'>{meta.circleBadge}</span>
+      </div>
 
       <figure className="hero_photo reveal" data-reveal="right">
         <img

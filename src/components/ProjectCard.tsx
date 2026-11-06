@@ -9,7 +9,7 @@ export const ProjectCard: FC<ProjectCardProps> = ({ project }) => {
   return (
     <article className={`proj ${project.colorClass}`}>
       <div className="proj_top">
-        <span className="proj_idx">{project.num}</span>
+        <span></span>
         <div className="proj_badges">
           {project.tags.slice(0, 2).map((tag) => (
             <span key={tag} className="proj_microtag">

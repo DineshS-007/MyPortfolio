@@ -1,9 +1,9 @@
 import type { FC } from 'react'
 
 interface SectionHeadProps {
-  idx: string
-  title: string
-  note: string
+  idx?: string
+  title?: string
+  note?: string
 }
 
 export const SectionHead: FC<SectionHeadProps> = ({ idx, title, note }) => {

@@ -8,7 +8,6 @@ export const StackSection: React.FC = () => {
   return (
     <section className="stack" id="stack">
       <SectionHead
-        idx="(01)"
         title="What I work with"
         note="// languages & tools"
       />

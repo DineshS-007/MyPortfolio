@@ -39,9 +39,7 @@ export const ProjectsSection: React.FC = () => {
   return (
     <section className="projects" id="projects">
       <SectionHead
-        idx="(02)"
-        title="Selected work"
-        note="// scroll sideways →"
+        title="Hands on experience"
       />
 
       <div className="projects_rail" ref={railRef} id="rail">

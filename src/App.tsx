@@ -4,11 +4,10 @@ import { useIntersectionReveal } from './hooks/useIntersectionReveal'
 // import { Ticker } from './components/Ticker'
 import { Header } from './components/Header'
 import { HeroSection } from './sections/HeroSection'
-import { ManifestoSection } from './sections/ManifestoSection'
+import { AboutSection } from './sections/AboutSection'
 import { StackSection } from './sections/StackSection'
 import { ProjectsSection } from './sections/ProjectsSection'
 import { ExperienceSection } from './sections/ExperienceSection'
-import { ProcessSection } from './sections/ProcessSection'
 import { FooterSection } from './sections/FooterSection'
 
 export function App() {
@@ -34,11 +33,10 @@ export function App() {
       {/* ═══ MAIN SECTIONS ═══ */}
       <main id="top">
         <HeroSection />
-        <ManifestoSection />
+        <AboutSection />
         <StackSection />
         <ProjectsSection />
         <ExperienceSection />
-        <ProcessSection />
       </main>
 
       {/* ═══ FOOTER ═══ */}
