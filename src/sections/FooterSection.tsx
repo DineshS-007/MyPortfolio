@@ -1,5 +1,9 @@
 import React, { useState } from 'react'
 import { PORTFOLIO_DATA } from '../constants/portfolioData'
+import { TiSocialLinkedin } from 'react-icons/ti'
+import { IoIosMail } from 'react-icons/io'
+import { FaLocationDot } from 'react-icons/fa6'
+import { IoPerson } from 'react-icons/io5'
 
 type FormStatus = 'idle' | 'sending' | 'sent' | 'error'
 
@@ -111,12 +115,25 @@ export const FooterSection: React.FC = () => {
           </h2>
 
           <div className="contact_links">
-            <a href={`mailto:${meta.email}`} className="contact_link">
-              <span className="contact_link_label">Email:</span>
+            <a
+              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+                meta.email.trim()
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="contact_link"
+            >
+              <span className="contact_link_label">
+                <IoIosMail className="contact_link_icon contact_link_icon--lg" aria-hidden="true" />
+                Email:
+              </span>
               <span className="contact_link_value">{meta.email}</span>
             </a>
             <a href={`tel:${meta.phone}`} className="contact_link">
-              <span className="contact_link_label">Phone:</span>
+              <span className="contact_link_label">
+                <IoPerson className="contact_link_icon" aria-hidden="true" />
+                Phone:
+              </span>
               <span className="contact_link_value">{meta.phoneFormatted}</span>
             </a>
             <a
@@ -125,11 +142,17 @@ export const FooterSection: React.FC = () => {
               rel="noopener noreferrer"
               className="contact_link"
             >
-              <span className="contact_link_label">LinkedIn:</span>
+              <span className="contact_link_label">
+                <TiSocialLinkedin className="contact_link_icon contact_link_icon--lg" aria-hidden="true" />
+                LinkedIn:
+              </span>
               <span className="contact_link_value">{meta.linkedInDisplay}</span>
             </a>
             <div className="contact_link">
-              <span className="contact_link_label">Location:</span>
+              <span className="contact_link_label">
+                <FaLocationDot className="contact_link_icon" aria-hidden="true" />
+                Location:
+              </span>
               <span className="contact_link_value">{meta.location}</span>
             </div>
           </div>

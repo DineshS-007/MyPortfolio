@@ -2,6 +2,9 @@ import type { FC } from 'react'
 import { PORTFOLIO_DATA } from '../constants/portfolioData'
 import { Pill } from '../components/Pill'
 import heroPhoto from '../assets/hero-portrait.jpg'
+import Resume from '../../public/Dinesh S.pdf'
+import { TiSocialLinkedin } from 'react-icons/ti'
+import { FaGithub } from 'react-icons/fa6'
 
 export const HeroSection: FC = () => {
   const { meta } = PORTFOLIO_DATA
@@ -37,9 +40,31 @@ export const HeroSection: FC = () => {
         <Pill href="#projects" variant="lime" size="big">
           View projects
         </Pill>
-        <Pill href="#doposle" variant="ghost" size="big" showArrow={false}>
+        <Pill href={Resume} external variant="ghost" size="big" showArrow={false}>
           View Resume
         </Pill>
+        <div className="hero_socials">
+          <a
+            href={meta.linkedIn}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero_social"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <TiSocialLinkedin size={26} aria-hidden="true" />
+          </a>
+          <a
+            href={meta.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero_social"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <FaGithub size={22} aria-hidden="true" />
+          </a>
+        </div>
       </div>
     </section>
   )

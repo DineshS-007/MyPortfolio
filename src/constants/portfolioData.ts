@@ -59,7 +59,7 @@ export const PORTFOLIO_DATA = {
     phoneFormatted: '+91 93606 32570',
     linkedIn: 'https://www.linkedin.com/in/dineshs-/',
     linkedInDisplay: 'linkedin.com/in/dineshs-',
-    github: 'https://github.com/dineshsankar',
+    github: 'https://github.com/DineshS-007',
     githubDisplay: 'GitHub: @dineshsankar',
     copyright: '© 2026 DINESH S®',
   },
