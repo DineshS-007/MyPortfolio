@@ -1830,7 +1830,7 @@ a.contact_link:hover {
   cursor: pointer;
   margin-top: 6px;
   transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
-  align-self: flex-start;
+
   box-shadow: 4px 4px 0 var(--ink);
 }
 

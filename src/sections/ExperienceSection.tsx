@@ -4,7 +4,7 @@ import { SectionHead } from '../components/SectionHead'
 import Coderzlogo from '../assets/Coderz-logo.svg'
 
 // ─── Flow map node types ───────────────────────────────────────────────────
-type NodeKind = 'edu' | 'intern' | 'job'
+type NodeKind = 'edu' | 'intern'
 
 interface FlowNode {
   kind: NodeKind
@@ -18,8 +18,8 @@ interface FlowNode {
 
 const KIND_META: Record<NodeKind, { label: string; color: string; icon: string }> = {
   edu:    { label: 'EDUCATION',   color: 'var(--cream)', icon: '🎓' },
-  intern: { label: 'INTERNSHIP',  color: 'var(--lime)',  icon: '⚡' },
-  job:    { label: 'JOB',         color: 'var(--mint)',  icon: '💼' },
+  intern: { label: 'INTERNSHIP --> JOB',  color: 'var(--lime)',  icon: '💼' },
+  // job:    { label: 'JOB',         color: 'var(--mint)',  icon: '💼' },
 }
 
 // ─── Code card: each line rendered with syntax colours ────────────────────
