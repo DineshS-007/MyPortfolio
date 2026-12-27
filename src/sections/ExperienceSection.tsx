@@ -17,8 +17,8 @@ interface FlowNode {
 }
 
 const KIND_META: Record<NodeKind, { label: string; color: string; icon: string }> = {
-  edu:    { label: 'EDUCATION',   color: 'var(--cream)', icon: '🎓' },
-  intern: { label: 'INTERNSHIP --> JOB',  color: 'var(--lime)',  icon: '💼' },
+  edu: { label: 'EDUCATION', color: 'var(--cream)', icon: '🎓' },
+  intern: { label: 'INTERNSHIP --> JOB', color: 'var(--lime)', icon: '💼' },
   // job:    { label: 'JOB',         color: 'var(--mint)',  icon: '💼' },
 }
 
@@ -32,19 +32,19 @@ interface CodeLine {
 }
 
 const CODE_LINES: CodeLine[] = [
-  { type: 'comment',   text: '// dinesh.config.tsx' },
-  { type: 'tag',       text: '<DevProfile' },
-  { type: 'key',       text: '  name',    value: '"Dinesh S"' },
-  { type: 'key',       text: '  role',    value: '"Frontend Developer"' },
-  { type: 'key',       text: '  base',    value: '"Chennai, India 📍"' },
-  { type: 'key',       text: '  exp',     value: '"1 yr in production"' },
-  { type: 'arr-open',  text: '  focus={[' },
-  { type: 'arr-item',  text: '    "React Native",' },
-  { type: 'arr-item',  text: '    "React.js",' },
-  { type: 'arr-item',  text: '    "Next.js",' },
+  { type: 'comment', text: '// dinesh.config.tsx' },
+  { type: 'tag', text: '<DevProfile' },
+  { type: 'key', text: '  name', value: '"Dinesh S"' },
+  { type: 'key', text: '  role', value: '"Software Developer"' },
+  { type: 'key', text: '  base', value: '"Chennai, India 📍"' },
+  { type: 'key', text: '  exp', value: '"1 yr in production"' },
+  { type: 'arr-open', text: '  focus={[' },
+  { type: 'arr-item', text: '    "React Native",' },
+  { type: 'arr-item', text: '    "React.js",' },
+  { type: 'arr-item', text: '    "Next.js",' },
   { type: 'arr-close', text: '  ]}' },
-  { type: 'key',       text: '  status',  value: '"open to work 🟢"' },
-  { type: 'tag',       text: '/>' },
+  { type: 'key', text: '  status', value: '"open to work 🟢"' },
+  { type: 'tag', text: '/>' },
 ]
 
 export const ExperienceSection: React.FC = () => {
@@ -98,7 +98,7 @@ export const ExperienceSection: React.FC = () => {
           <div className="flowmap">
             {flowNodes.map((node, idx) => {
               const nodeMeta = KIND_META[node.kind]
-              const isLast   = idx === flowNodes.length - 1
+              const isLast = idx === flowNodes.length - 1
               return (
                 <React.Fragment key={idx}>
                   <div className={`flowmap-node flowmap-node--${node.kind} reveal`}>
@@ -186,12 +186,17 @@ export const ExperienceSection: React.FC = () => {
                 </div>
               ))}
             </pre>
-          </div>  
+          </div>
 
           {/* CTA */}
           <div className="exp-sidebar_cta reveal">
             <p className="exp-sidebar_section-label">// LET'S CONNECT</p>
-            <a href={`mailto:${meta.email}`} className="exp-cta-btn">
+            <a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+              meta.email.trim()
+            )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="exp-cta-btn">
               <span>Hire me</span>
               <span className="exp-cta-btn_arr">→</span>
             </a>

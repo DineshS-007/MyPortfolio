@@ -3,6 +3,7 @@ import { useScrollSpy } from './hooks/useScrollSpy'
 import { useIntersectionReveal } from './hooks/useIntersectionReveal'
 // import { Ticker } from './components/Ticker'
 import { Header } from './components/Header'
+import { Preloader } from './components/Preloader'
 import { HeroSection } from './sections/HeroSection'
 import { AboutSection } from './sections/AboutSection'
 import { StackSection } from './sections/StackSection'
@@ -24,6 +25,8 @@ export function App() {
 
   return (
     <>
+      <Preloader />
+
       {/* ═══ TICKER TAPE ═══ */}
       {/* <Ticker items={PORTFOLIO_DATA.tickerItems} /> */}
 

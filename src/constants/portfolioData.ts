@@ -46,11 +46,11 @@ export interface EducationItem {
 
 export const PORTFOLIO_DATA = {
   meta: {
-    siteTitle: 'DINESH S — Frontend & Mobile Developer',
-    roleTag: 'dinesh.dev — frontend & mobile',
+    siteTitle: 'DINESH S — Software & Mobile Developer',
+    roleTag: 'dinesh.dev — Software & mobile',
     location: 'Chennai, INDIA · IST',
     experienceBadge: '1+ year in production',
-    heroLine1: 'FRONTEND',
+    heroLine1: 'SOFTWARE',
     heroLine2: 'DEVELOPER',
     circleBadge: '</>',
     heroCaption: 'Built to create. Trusted to ship.',
